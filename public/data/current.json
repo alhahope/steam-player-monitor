@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T21:12:39.281Z",
-  "checkedAt": "2026-11-28T21:12:39.281Z",
+  "generatedAt": "2026-11-29T02:17:37.583Z",
+  "checkedAt": "2026-11-29T02:17:37.583Z",
   "source": "steam",
   "status": {
     "ok": false,
@@ -15,9 +15,9 @@
       "name": "Counter-Strike 2",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1780435263",
       "storeUrl": "https://store.steampowered.com/app/730",
-      "currentPlayers": 982862,
-      "previousPlayers": 1207104,
-      "change": -224242
+      "currentPlayers": 528958,
+      "previousPlayers": 982862,
+      "change": -453904
     },
     {
       "appid": 578080,
@@ -27,9 +27,9 @@
       "name": "PUBG: BATTLEGROUNDS",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/841ea38bc58cabb70aef65365cf50bc2d79329d9/header.jpg?t=1781659328",
       "storeUrl": "https://store.steampowered.com/app/578080",
-      "currentPlayers": 176164,
-      "previousPlayers": 714654,
-      "change": -538490
+      "currentPlayers": 146299,
+      "previousPlayers": 176164,
+      "change": -29865
     },
     {
       "appid": 570,
@@ -39,9 +39,9 @@
       "name": "Dota 2",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1769535998",
       "storeUrl": "https://store.steampowered.com/app/570",
-      "currentPlayers": 709243,
-      "previousPlayers": 820393,
-      "change": -111150
+      "currentPlayers": 455301,
+      "previousPlayers": 709243,
+      "change": -253942
     },
     {
       "appid": 431960,
@@ -51,9 +51,9 @@
       "name": "Wallpaper Engine",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/header.jpg?t=1779452230",
       "storeUrl": "https://store.steampowered.com/app/431960",
-      "currentPlayers": 58669,
-      "previousPlayers": 118644,
-      "change": -59975
+      "currentPlayers": 65491,
+      "previousPlayers": 58669,
+      "change": 6822
     },
     {
       "appid": 4262460,
@@ -63,9 +63,9 @@
       "name": "ROB RUN",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1793811654",
       "storeUrl": "https://store.steampowered.com/app/4262460",
-      "currentPlayers": 421593,
-      "previousPlayers": 314855,
-      "change": 106738
+      "currentPlayers": 269130,
+      "previousPlayers": 421593,
+      "change": -152463
     },
     {
       "appid": 1422450,
@@ -88,9 +88,9 @@
       "name": "Apex Legends™",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/0bd74245b869287a2dc7f682e6013f7ed08d98e3/header.jpg?t=1778502442",
       "storeUrl": "https://store.steampowered.com/app/1172470",
-      "currentPlayers": 69406,
-      "previousPlayers": 232013,
-      "change": -162607
+      "currentPlayers": 74322,
+      "previousPlayers": 69406,
+      "change": 4916
     },
     {
       "appid": 2868840,
@@ -100,9 +100,9 @@
       "name": "Slay the Spire 2",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1776735385",
       "storeUrl": "https://store.steampowered.com/app/2868840",
-      "currentPlayers": 67255,
-      "previousPlayers": 125257,
-      "change": -58002
+      "currentPlayers": 77462,
+      "previousPlayers": 67255,
+      "change": 10207
     },
     {
       "appid": 3240220,
@@ -112,9 +112,9 @@
       "name": "Grand Theft Auto V Enhanced",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
       "storeUrl": "https://store.steampowered.com/app/3240220",
-      "currentPlayers": 82648,
-      "previousPlayers": 139291,
-      "change": -56643
+      "currentPlayers": 68355,
+      "previousPlayers": 82648,
+      "change": -14293
     },
     {
       "appid": 1938090,
@@ -124,9 +124,9 @@
       "name": "Call of Duty®",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/23af6cf41e2d09620caa07700a4cb3288dbcbaa8/header.jpg?t=1783440243",
       "storeUrl": "https://store.steampowered.com/app/1938090",
-      "currentPlayers": 100432,
-      "previousPlayers": 98641,
-      "change": 1791
+      "currentPlayers": 97342,
+      "previousPlayers": 100432,
+      "change": -3090
     },
     {
       "appid": 4115450,
@@ -136,9 +136,9 @@
       "name": "Phantom Blade Zero",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header.jpg?t=1793261976",
       "storeUrl": "https://store.steampowered.com/app/4115450",
-      "currentPlayers": 26166,
-      "previousPlayers": 127502,
-      "change": -101336
+      "currentPlayers": 53098,
+      "previousPlayers": 26166,
+      "change": 26932
     },
     {
       "appid": 236390,
@@ -148,9 +148,9 @@
       "name": "War Thunder",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/65885881b96806d55fea45e130233fdafd78b129/header.jpg?t=1783408533",
       "storeUrl": "https://store.steampowered.com/app/236390",
-      "currentPlayers": 58126,
-      "previousPlayers": 84569,
-      "change": -26443
+      "currentPlayers": 41832,
+      "previousPlayers": 58126,
+      "change": -16294
     },
     {
       "appid": 1091500,
@@ -160,9 +160,9 @@
       "name": "Cyberpunk 2077",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1769690377",
       "storeUrl": "https://store.steampowered.com/app/1091500",
-      "currentPlayers": 95171,
-      "previousPlayers": 91964,
-      "change": 3207
+      "currentPlayers": 77485,
+      "previousPlayers": 95171,
+      "change": -17686
     },
     {
       "appid": 322170,
@@ -172,9 +172,9 @@
       "name": "Geometry Dash",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/header.jpg?t=1775300400",
       "storeUrl": "https://store.steampowered.com/app/322170",
-      "currentPlayers": 60949,
-      "previousPlayers": 50482,
-      "change": 10467
+      "currentPlayers": 43148,
+      "previousPlayers": 60949,
+      "change": -17801
     },
     {
       "appid": 1973530,
@@ -184,9 +184,9 @@
       "name": "Limbus Company",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1783074489",
       "storeUrl": "https://store.steampowered.com/app/1973530",
-      "currentPlayers": 27999,
-      "previousPlayers": 72721,
-      "change": -44722
+      "currentPlayers": 44789,
+      "previousPlayers": 27999,
+      "change": 16790
     },
     {
       "appid": 1174180,
@@ -196,9 +196,9 @@
       "name": "Red Dead Redemption 2",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
       "storeUrl": "https://store.steampowered.com/app/1174180",
-      "currentPlayers": 76664,
-      "previousPlayers": 90234,
-      "change": -13570
+      "currentPlayers": 62391,
+      "previousPlayers": 76664,
+      "change": -14273
     },
     {
       "appid": 381210,
@@ -208,9 +208,9 @@
       "name": "Dead by Daylight",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/66727e8249aae119400352d4b1d84928f924939c/header_alt_assets_8.jpg?t=1782395976",
       "storeUrl": "https://store.steampowered.com/app/381210",
-      "currentPlayers": 57058,
-      "previousPlayers": 58749,
-      "change": -1691
+      "currentPlayers": 44670,
+      "previousPlayers": 57058,
+      "change": -12388
     },
     {
       "appid": 2767030,
@@ -220,9 +220,9 @@
       "name": "Marvel Rivals",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/4a41f0888ee8d13bd2aa84a4fa2bf5a4e3e7dc39/header.jpg?t=1781255145",
       "storeUrl": "https://store.steampowered.com/app/2767030",
-      "currentPlayers": 61789,
-      "previousPlayers": 39568,
-      "change": 22221
+      "currentPlayers": 61837,
+      "previousPlayers": 61789,
+      "change": 48
     },
     {
       "appid": 359550,
@@ -232,9 +232,9 @@
       "name": "Tom Clancy's Rainbow Six Siege",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/d8a94437103c0b244ad4a9dbb8cc2d912e3b36ce/header_alt_assets_24.jpg?t=1783011073",
       "storeUrl": "https://store.steampowered.com/app/359550",
-      "currentPlayers": 68196,
-      "previousPlayers": 46057,
-      "change": 22139
+      "currentPlayers": 61376,
+      "previousPlayers": 68196,
+      "change": -6820
     },
     {
       "appid": 271590,
@@ -244,9 +244,9 @@
       "name": "Grand Theft Auto V Legacy",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg?t=1765387725",
       "storeUrl": "https://store.steampowered.com/app/271590",
-      "currentPlayers": 65909,
-      "previousPlayers": 88752,
-      "change": -22843
+      "currentPlayers": 40218,
+      "previousPlayers": 65909,
+      "change": -25691
     },
     {
       "appid": 250900,
@@ -256,9 +256,9 @@
       "name": "The Binding of Isaac: Rebirth",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/header.jpg?t=1731977365",
       "storeUrl": "https://store.steampowered.com/app/250900",
-      "currentPlayers": 33499,
-      "previousPlayers": 43472,
-      "change": -9973
+      "currentPlayers": 26576,
+      "previousPlayers": 33499,
+      "change": -6923
     },
     {
       "appid": 230410,
@@ -268,9 +268,9 @@
       "name": "Warframe",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/a000b4bf98dde5d51cd44206f1ac21d04841017e/header.jpg?t=1783354915",
       "storeUrl": "https://store.steampowered.com/app/230410",
-      "currentPlayers": 53484,
-      "previousPlayers": 69691,
-      "change": -16207
+      "currentPlayers": 53115,
+      "previousPlayers": 53484,
+      "change": -369
     },
     {
       "appid": 2357570,
@@ -280,9 +280,9 @@
       "name": "Overwatch®",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/217c51ee328bb2f97c66776bb92b1ddb3d8333fe/header_alt_assets_21.jpg?t=1782523417",
       "storeUrl": "https://store.steampowered.com/app/2357570",
-      "currentPlayers": 43870,
-      "previousPlayers": 42246,
-      "change": 1624
+      "currentPlayers": 42979,
+      "previousPlayers": 43870,
+      "change": -891
     },
     {
       "appid": 413150,
@@ -292,9 +292,9 @@
       "name": "Stardew Valley",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1754692865",
       "storeUrl": "https://store.steampowered.com/app/413150",
-      "currentPlayers": 44675,
-      "previousPlayers": 75710,
-      "change": -31035
+      "currentPlayers": 44592,
+      "previousPlayers": 44675,
+      "change": -83
     },
     {
       "appid": 227300,
@@ -304,9 +304,9 @@
       "name": "Euro Truck Simulator 2",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1782839042",
       "storeUrl": "https://store.steampowered.com/app/227300",
-      "currentPlayers": 48796,
-      "previousPlayers": 53484,
-      "change": -4688
+      "currentPlayers": 19267,
+      "previousPlayers": 48796,
+      "change": -29529
     },
     {
       "appid": 252490,
@@ -316,9 +316,9 @@
       "name": "Rust",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
       "storeUrl": "https://store.steampowered.com/app/252490",
-      "currentPlayers": 99962,
-      "previousPlayers": 100575,
-      "change": -613
+      "currentPlayers": 61436,
+      "previousPlayers": 99962,
+      "change": -38526
     },
     {
       "appid": 105600,
@@ -328,9 +328,9 @@
       "name": "Terraria",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg?t=1769844435",
       "storeUrl": "https://store.steampowered.com/app/105600",
-      "currentPlayers": 27724,
-      "previousPlayers": 39692,
-      "change": -11968
+      "currentPlayers": 25065,
+      "previousPlayers": 27724,
+      "change": -2659
     },
     {
       "appid": 3393110,
@@ -340,9 +340,9 @@
       "name": "AION 2",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3393110/10aa4b096ebe6af0d1dd7882e5ba004271aef6f7/header.jpg?t=1790806400",
       "storeUrl": "https://store.steampowered.com/app/3393110",
-      "currentPlayers": 117932,
-      "previousPlayers": 119644,
-      "change": -1712
+      "currentPlayers": 90171,
+      "previousPlayers": 117932,
+      "change": -27761
     },
     {
       "appid": 440,
@@ -352,9 +352,9 @@
       "name": "Team Fortress 2",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg?t=1757348372",
       "storeUrl": "https://store.steampowered.com/app/440",
-      "currentPlayers": 104329,
-      "previousPlayers": 111951,
-      "change": -7622
+      "currentPlayers": 90185,
+      "previousPlayers": 104329,
+      "change": -14144
     },
     {
       "appid": 438100,
@@ -364,9 +364,9 @@
       "name": "VRChat",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/header.jpg?t=1762366454",
       "storeUrl": "https://store.steampowered.com/app/438100",
-      "currentPlayers": 52372,
-      "previousPlayers": 57068,
-      "change": -4696
+      "currentPlayers": 57904,
+      "previousPlayers": 52372,
+      "change": 5532
     },
     {
       "appid": 2507950,
@@ -376,9 +376,9 @@
       "name": "Delta Force",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/3ae5740670d823fe86a8405a73b01469b6885597/header_alt_assets_12.jpg?t=1782975572",
       "storeUrl": "https://store.steampowered.com/app/2507950",
-      "currentPlayers": 29543,
-      "previousPlayers": 98517,
-      "change": -68974
+      "currentPlayers": 36028,
+      "previousPlayers": 29543,
+      "change": 6485
     },
     {
       "appid": 550,
@@ -388,9 +388,9 @@
       "name": "Left 4 Dead 2",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/header.jpg?t=1772742214",
       "storeUrl": "https://store.steampowered.com/app/550",
-      "currentPlayers": 25438,
-      "previousPlayers": 32282,
-      "change": -6844
+      "currentPlayers": 30239,
+      "previousPlayers": 25438,
+      "change": 4801
     },
     {
       "appid": 3241660,
@@ -400,9 +400,9 @@
       "name": "R.E.P.O.",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/a12c92856b71315da885924ea5e1d5290c8025b8/header_alt_assets_2.jpg?t=1778158882",
       "storeUrl": "https://store.steampowered.com/app/3241660",
-      "currentPlayers": 35345,
-      "previousPlayers": 33429,
-      "change": 1916
+      "currentPlayers": 21407,
+      "previousPlayers": 35345,
+      "change": -13938
     },
     {
       "appid": 553850,
@@ -412,9 +412,9 @@
       "name": "HELLDIVERS™ 2",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/f11c258b04a5e3e7771c1bab60f324ebf6c6c6fb/header.jpg?t=1779899567",
       "storeUrl": "https://store.steampowered.com/app/553850",
-      "currentPlayers": 26046,
-      "previousPlayers": 29865,
-      "change": -3819
+      "currentPlayers": 24427,
+      "previousPlayers": 26046,
+      "change": -1619
     },
     {
       "appid": 2807960,
@@ -424,9 +424,9 @@
       "name": "Battlefield™ 6",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg?t=1783436512",
       "storeUrl": "https://store.steampowered.com/app/2807960",
-      "currentPlayers": 33111,
-      "previousPlayers": 35249,
-      "change": -2138
+      "currentPlayers": 25892,
+      "previousPlayers": 33111,
+      "change": -7219
     },
     {
       "appid": 4080220,
@@ -436,9 +436,9 @@
       "name": "Steam App 4080220",
       "capsuleUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4080220/header.jpg",
       "storeUrl": "https://store.steampowered.com/app/4080220",
-      "currentPlayers": 56393,
-      "previousPlayers": 52655,
-      "change": 3738
+      "currentPlayers": 31074,
+      "previousPlayers": 56393,
+      "change": -25319
     },
     {
       "appid": 1867240,
@@ -448,9 +448,9 @@
       "name": "WARDOGS",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1867240/59d4daf753bd5d982e6675f7eee363bc817c574e/header.jpg?t=1789059636",
       "storeUrl": "https://store.steampowered.com/app/1867240",
-      "currentPlayers": 67963,
-      "previousPlayers": 48424,
-      "change": 19539
+      "currentPlayers": 49202,
+      "previousPlayers": 67963,
+      "change": -18761
     },
     {
       "appid": 322330,
@@ -460,9 +460,9 @@
       "name": "Don't Starve Together",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/da5d1bc20a2b35fe987c68047ba96a7f3d25c982/header_alt_assets_50.jpg?t=1782413299",
       "storeUrl": "https://store.steampowered.com/app/322330",
-      "currentPlayers": 15542,
-      "previousPlayers": 55010,
-      "change": -39468
+      "currentPlayers": 18773,
+      "previousPlayers": 15542,
+      "change": 3231
     },
     {
       "appid": 394360,
@@ -472,9 +472,9 @@
       "name": "Hearts of Iron IV",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/67bbd0057627fc2244793bcdd09260c2539499cf/header.jpg?t=1782396105",
       "storeUrl": "https://store.steampowered.com/app/394360",
-      "currentPlayers": 39183,
-      "previousPlayers": 53466,
-      "change": -14283
+      "currentPlayers": 26779,
+      "previousPlayers": 39183,
+      "change": -12404
     },
     {
       "appid": 4348910,
@@ -484,9 +484,9 @@
       "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/b241a3bc1cb144e70a4840157e127212738ea5b3/header_alt_assets_3.jpg?t=1793220934",
       "storeUrl": "https://store.steampowered.com/app/4348910",
-      "currentPlayers": 23685,
-      "previousPlayers": 67345,
-      "change": -43660
+      "currentPlayers": 32156,
+      "previousPlayers": 23685,
+      "change": 8471
     },
     {
       "appid": 284160,
@@ -496,9 +496,9 @@
       "name": "BeamNG.drive",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/284160/17f8af1312bc48e6cd90e5fb639d4981682af260/header.jpg?t=1772048121",
       "storeUrl": "https://store.steampowered.com/app/284160",
-      "currentPlayers": 26276,
-      "previousPlayers": 24227,
-      "change": 2049
+      "currentPlayers": 16162,
+      "previousPlayers": 26276,
+      "change": -10114
     },
     {
       "appid": 1203220,
@@ -508,9 +508,9 @@
       "name": "NARAKA: BLADEPOINT",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/3cd5888eae926f78cdeab6de30cb1cd94ef8b9b1/header.jpg?t=1783344476",
       "storeUrl": "https://store.steampowered.com/app/1203220",
-      "currentPlayers": 7807,
-      "previousPlayers": 60265,
-      "change": -52458
+      "currentPlayers": 12278,
+      "previousPlayers": 7807,
+      "change": 4471
     },
     {
       "appid": 1086940,
@@ -520,9 +520,9 @@
       "name": "Baldur's Gate 3",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
       "storeUrl": "https://store.steampowered.com/app/1086940",
-      "currentPlayers": 52481,
-      "previousPlayers": 41314,
-      "change": 11167
+      "currentPlayers": 43715,
+      "previousPlayers": 52481,
+      "change": -8766
     },
     {
       "appid": 4000,
@@ -532,9 +532,9 @@
       "name": "Garry's Mod",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000/header.jpg?t=1776868682",
       "storeUrl": "https://store.steampowered.com/app/4000",
-      "currentPlayers": 33380,
-      "previousPlayers": 29531,
-      "change": 3849
+      "currentPlayers": 23982,
+      "previousPlayers": 33380,
+      "change": -9398
     },
     {
       "appid": 1808500,
@@ -544,9 +544,9 @@
       "name": "ARC Raiders",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/982cca1f1f19a646301b6051e82562d29092d63e/header_alt_assets_5.jpg?t=1781265791",
       "storeUrl": "https://store.steampowered.com/app/1808500",
-      "currentPlayers": 48611,
-      "previousPlayers": 32350,
-      "change": 16261
+      "currentPlayers": 34990,
+      "previousPlayers": 48611,
+      "change": -13621
     },
     {
       "appid": 108600,
@@ -556,9 +556,9 @@
       "name": "Project Zomboid",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1787740093",
       "storeUrl": "https://store.steampowered.com/app/108600",
-      "currentPlayers": 40324,
-      "previousPlayers": 38875,
-      "change": 1449
+      "currentPlayers": 33386,
+      "previousPlayers": 40324,
+      "change": -6938
     },
     {
       "appid": 489830,
@@ -568,9 +568,9 @@
       "name": "The Elder Scrolls V: Skyrim Special Edition",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489830/header.jpg?t=1786648247",
       "storeUrl": "https://store.steampowered.com/app/489830",
-      "currentPlayers": 38655,
-      "previousPlayers": 28127,
-      "change": 10528
+      "currentPlayers": 31690,
+      "previousPlayers": 38655,
+      "change": -6965
     },
     {
       "appid": 1426210,
@@ -580,9 +580,9 @@
       "name": "It Takes Two",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1777395376",
       "storeUrl": "https://store.steampowered.com/app/1426210",
-      "currentPlayers": 10631,
-      "previousPlayers": 55868,
-      "change": -45237
+      "currentPlayers": 7892,
+      "previousPlayers": 10631,
+      "change": -2739
     },
     {
       "appid": 1449850,
@@ -592,9 +592,9 @@
       "name": "Yu-Gi-Oh! Master Duel",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449850/3dabbf618664c7a561202771e3754b6690949159/header.jpg?t=1788064919",
       "storeUrl": "https://store.steampowered.com/app/1449850",
-      "currentPlayers": 9097,
-      "previousPlayers": 18033,
-      "change": -8936
+      "currentPlayers": 13082,
+      "previousPlayers": 9097,
+      "change": 3985
     },
     {
       "appid": 252950,
@@ -604,9 +604,9 @@
       "name": "Rocket League®",
       "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/0a3a0440e101436b154c06040722f27950d67e22/header_alt_assets_16.jpg?t=1781288662",
       "storeUrl": "https://store.steampowered.com/app/252950",
-      "currentPlayers": 24484,
-      "previousPlayers": 12513,
-      "change": 11971
+      "currentPlayers": 17758,
+      "previousPlayers": 24484,
+      "change": -6726
     }
   ]
 }
